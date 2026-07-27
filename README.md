@@ -10,3 +10,18 @@ request, and merge it. Its recieves no other purpose.
 ## Getting started
 
 Clone the repo and read this file. That's it — there's nothing to install.
+
+## Video (Remotion)
+
+This project also includes a [Remotion](https://www.remotion.dev) video scaffold under `src/`.
+
+```console
+npm i
+npm run dev
+```
+
+To render the video:
+
+```console
+npx remotion render
+```
