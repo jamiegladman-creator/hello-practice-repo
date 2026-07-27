@@ -5,7 +5,7 @@ A tiny practice project for learning the pull request workflow with Claude Code.
 ## What this is
 
 This repo exists so you can practice the full loop: make a change, open a pull
-request, and merge it. Its recieves no other purpose.
+request, and merge it. It serves no other purpose.
 
 ## Getting started
 
